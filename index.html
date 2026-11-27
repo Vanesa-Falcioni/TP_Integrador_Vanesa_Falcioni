@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="es" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./css/bootstrap.min.css" rel="stylesheet" />
+    <link href="./css/style.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <title>Vanesa Falcioni | Porfolio</title>
+    <link rel="icon" type="image/svg+xml" href="./img/LOGO VF.svg" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="sticky-top bg-white shadow-sm">
+      <!-- menu de navegacion -->
+      <nav class="navbar lg:navbar-expand py-3">
+        <div class="container">
+          <a
+            href="#inicio"
+            class="navbar-brand d-flex align-items-center gap-2 fw-bold"
+          >
+            <img src="./img/LOGO VF.svg" alt="Logo VF" height="38" />
+            <span>Vanesa Falcioni</span>
+          </a>
+          <button
+            class="btn-icon navbar-toggler"
+            type="button"
+            data-bs-toggle="drawer"
+            data-bs-target="#navBarNav"
+            aria-controls="navBarNav"
+            aria-expanded="false"
+            aria-label="Abrir menú"
+          >
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog
+            class="drawer drawer-end"
+            tabindex="-1"
+            id="navBarNav"
+            aria-labelledby="navBarNavLabel"
+          >
+            <div class="drawer-header">
+              <h5 class="drawer-title" id="navBarNavLabel">Menú</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="drawer"
+                aria-label="Cerrar"
+              ></button>
+            </div>
+            <div class="drawer-body justify-content-end">
+              <ul class="navbar-nav lg:gap-2 lg:align-items-center">
+                <li class="nav-item">
+                  <a class="nav-link" href="#inicio">Inicio</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#sobre-mi">Sobre mí</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#habilidades">Habilidades</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#proyectos">Proyectos</a>
+                </li>
+                <li class="nav-item">
+                  <a
+                    class="btn btn-solid theme-primary px-3 lg:ms-2"
+                    href="#contacto"
+                    >Contacto</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero position-relative overflow-hidden py-5">
+        <div class="container py-4">
+          <div class="row align-items-center g-5">
+            <!-- columna izquierda: texto -->
+            <div class="col-12 lg:col-6 text-center lg:text-start">
+              <h1 class="fs-5xl fw-bold lh-1 mb-3 hero-titulo">
+                Hola, soy
+                <span class="d-block hero-nombre">Vanesa Falcioni</span>
+              </h1>
+
+              <p class="fs-lg mb-4">
+                Diseñando y creando experiencias digitales, con pasión por la
+                tecnología y la creatividad.
+              </p>
+            </div>
+
+            <!-- columna derecha: foto  -->
+            <div class="col-12 lg:col-6 text-center">
+              <div class="foto-marco position-relative d-inline-block">
+                <img
+                  src="./img/FOTO PERFIL-VF.jpeg"
+                  alt="Foto de perfil de Vanesa Falcioni"
+                  class="rounded-circle border border-5 border-white shadow foto-perfil"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2- SOBRE MÍ -->
+      <section id="sobre-mi" class="py-5 bg-subtle-secondary">
+        <div class="container py-3">
+          <div class="row">
+            <p class="seccion-etiqueta">Sobre mí</p>
+            <h2 class="fw-bold mb-4">
+              Me gusta que lo simple se vea bien hecho
+            </h2>
+            <div class="col-12 text-center lg:text-start">
+              <p class="mb-3">
+                Soy estudiante de la UnlPam y en la materia taller de diseño web
+                nos enfocamos en construir interfaces limpias, accesibles y
+                fáciles de recorrer en distintos tamaños de pantalla.
+              </p>
+              <p class="mb-0">
+                En este portafolio reúno los trabajos prácticos de la cursada y
+                mi proyecto integrador, cuidando la estructura, la tipografía y
+                el detalle visual.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3- HABILIDADES -->
+      <section id="habilidades" class="py-5">
+        <div class="container py-3">
+          <p class="seccion-etiqueta">Habilidades</p>
+          <h2 class="fw-bold mb-4">Lo que aprendí en la cursada</h2>
+
+          <div class="row justify-content-center g-3 text-center">
+            <div class="col-6 md:col-4 lg:col-3">
+              <div class="card-habilidad h-100">
+                <i class="fa-brands fa-html5"></i>
+                <div class="fw-semibold">HTML5</div>
+                <small>Estructura</small>
+              </div>
+            </div>
+
+            <div class="col-6 md:col-4 lg:col-3">
+              <div class="card-habilidad h-100">
+                <i class="fa-brands fa-css3-alt"></i>
+                <div class="fw-semibold">CSS3</div>
+                <small>Estilos</small>
+              </div>
+            </div>
+
+            <div class="col-6 md:col-4 lg:col-3">
+              <div class="card-habilidad h-100">
+                <i class="fa-brands fa-js"></i>
+                <div class="fw-semibold">JavaScript</div>
+                <small>Interactividad</small>
+              </div>
+            </div>
+
+            <div class="col-6 md:col-4 lg:col-3">
+              <div class="card-habilidad h-100">
+                <i class="fa-brands fa-github"></i>
+                <div class="fw-semibold">GitHub</div>
+                <small>Publicación</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4- PROYECTOS -->
+      <section id="proyectos" class="py-5 bg-subtle-secondary">
+        <div class="container py-3">
+          <p class="seccion-etiqueta">Proyectos</p>
+          <h2 class="fw-bold mb-2">Mis trabajos de la cursada</h2>
+          <p class="fg-secondary mb-4">
+            Los 6 proyectos de Diseño Web. Hacé clic para verlos en vivo.
+          </p>
+
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-10 justify-items-center"
+          >
+            <!-- tarjeta 1: lemon pie -->
+            <button
+              type="button"
+              class="card w-100 h-100 text-start p-0 overflow-hidden"
+              style="max-width: 320px"
+              data-bs-toggle="dialog"
+              data-bs-target="#lemonDialog"
+            >
+              <span class="ratio-4x3 w-100 d-block">
+                <img
+                  src="./img/LEMON PIE-VF.jpg"
+                  class="card-img-top w-100 h-100 object-fit-cover"
+                  alt="Lemon Pie"
+                />
+              </span>
+              <span class="card-body w-100 d-block">
+                <span class="d-block fs-xl fw-semibold text-center mb-0"
+                  >Lemon Pie</span
+                >
+              </span>
+            </button>
+
+            <dialog
+              class="dialog"
+              id="lemonDialog"
+              aria-labelledby="lemonDialogLabel"
+            >
+              <div class="dialog-header">
+                <h2 class="dialog-title" id="lemonDialogLabel">Lemon Pie</h2>
+                <button
+                  type="button"
+                  class="btn-close"
+                  data-bs-dismiss="dialog"
+                  aria-label="Cerrar"
+                ></button>
+              </div>
+              <div class="dialog-body">
+                <img
+                  src="./img/LEMON PIE-VF.jpg"
+                  alt="Lemon Pie"
+                  class="img-fluid object-fit-contain mb-3"
+                  style="max-height: 50vh"
+                />
+                <p>Corresponde al trabajo de Lemon Pie</p>
+              </div>
+              <a
+                class="btn btn-outline theme-primary"
+                href="https://vanesa-falcioni.github.io/Clase-2---tp-Lemon-Pie/"
+                target="_blank"
+                >Visitar sitio</a
+              >
+            </dialog>
+
+            <!-- tarjeta 2: cv batman -->
+            <button
+              type="button"
+              class="card w-100 h-100 text-start p-0 overflow-hidden"
+              style="max-width: 320px"
+              data-bs-toggle="dialog"
+              data-bs-target="#batmanDialog"
+            >
+              <span class="ratio-4x3 w-100 d-block">
+                <img
+                  src="./img/BATMAN-VFC.jpg"
+                  class="card-img-top w-100 h-100 object-fit-cover bg-white"
+                  alt="CV Batman"
+                />
+              </span>
+              <span class="card-body w-100 d-block">
+                <span class="d-block fs-xl fw-semibold text-center mb-0"
+                  >CV Batman</span
+                >
+              </span>
+            </button>
+
+            <dialog
+              class="dialog"
+              id="batmanDialog"
+              aria-labelledby="batmanDialogLabel"
+            >
+              <div class="dialog-header">
+                <h2 class="dialog-title" id="batmanDialogLabel">CV Batman</h2>
+                <button
+                  type="button"
+                  class="btn-close"
+                  data-bs-dismiss="dialog"
+                  aria-label="Cerrar"
+                ></button>
+              </div>
+              <div class="dialog-body">
+                <img
+                  src="./img/BATMAN-VFC.jpg"
+                  alt="CV Batman"
+                  class="img-fluid object-fit-contain mx-auto d-block mb-3"
+                  style="max-height: 50vh"
+                />
+                <p>Corresponde al trabajo del CV de Batman</p>
+              </div>
+              <a
+                class="btn btn-outline theme-primary"
+                href="https://vanesa-falcioni.github.io/TDW-Clase3-curriculum-Bruce-Waine/"
+                target="_blank"
+                >Visitar sitio</a
+              >
+            </dialog>
+
+            <!-- tarjeta 3: supers -->
+            <button
+              type="button"
+              class="card w-100 h-100 text-start p-0 overflow-hidden"
+              style="max-width: 320px"
+              data-bs-toggle="dialog"
+              data-bs-target="#superDialog"
+            >
+              <span class="ratio-4x3 w-100 d-block">
+                <img
+                  src="./img/SUPERHEROES-VFC.jpg"
+                  class="card-img-top w-100 h-100 object-fit-cover"
+                  alt="Súpers"
+                />
+              </span>
+              <span class="card-body w-100 d-block">
+                <span class="d-block fs-xl fw-semibold text-center mb-0"
+                  >Superhéroes</span
+                >
+              </span>
+            </button>
+
+            <dialog
+              class="dialog"
+              id="superDialog"
+              aria-labelledby="superDialogLabel"
+            >
+              <div class="dialog-header">
+                <h2 class="dialog-title" id="superDialogLabel">SuperHeroes</h2>
+                <button
+                  type="button"
+                  class="btn-close"
+                  data-bs-dismiss="dialog"
+                  aria-label="Cerrar"
+                ></button>
+              </div>
+              <div class="dialog-body">
+                <img
+                  src="./img/SUPERHEROES-VFC.jpg"
+                  alt="Súpers"
+                  class="img-fluid object-fit-contain mx-auto d-block mb-3"
+                  style="max-height: 50vh"
+                />
+                <p>Corresponde al trabajo de los superHeroes</p>
+              </div>
+              <a
+                class="btn btn-outline theme-primary"
+                href="https://vanesa-falcioni.github.io/TDW-Clase10--formulario-pseudoselectores/"
+                target="_blank"
+                >Visitar sitio</a
+              >
+            </dialog>
+
+            <!-- tarjeta 4: Pet Shop -->
+            <button
+              type="button"
+              class="card w-100 h-100 text-start p-0 overflow-hidden"
+              style="max-width: 320px"
+              data-bs-toggle="dialog"
+              data-bs-target="#petshopDialog"
+            >
+              <span class="ratio-4x3 w-100 d-block">
+                <img
+                  src="./img/PETSHOP-VFC.jpg"
+                  class="card-img-top w-100 h-100 object-fit-cover"
+                  alt="Pet Shop"
+                />
+              </span>
+              <span class="card-body w-100 d-block">
+                <span class="d-block fs-xl fw-semibold text-center mb-0"
+                  >Pet Shop</span
+                >
+              </span>
+            </button>
+
+            <dialog
+              class="dialog"
+              id="petshopDialog"
+              aria-labelledby="petshopDialogLabel"
+            >
+              <div class="dialog-header">
+                <h2 class="dialog-title" id="petshopDialogLabel">Pet Shop</h2>
+                <button
+                  type="button"
+                  class="btn-close"
+                  data-bs-dismiss="dialog"
+                  aria-label="Cerrar"
+                ></button>
+              </div>
+              <div class="dialog-body">
+                <img
+                  src="./img/PETSHOP-VFC.jpg"
+                  alt="Pet Shop"
+                  class="img-fluid object-fit-contain mx-auto d-block mb-3"
+                  style="max-height: 50vh"
+                />
+                <p>Corresponde al trabajo del petshop</p>
+              </div>
+              <a
+                class="btn btn-outline theme-primary"
+                href="https://vanesa-falcioni.github.io/Proyecto.Petshop/"
+                target="_blank"
+                >Visitar sitio</a
+              >
+            </dialog>
+
+            <!-- tarjeta 5: pizzeria -->
+            <button
+              type="button"
+              class="card w-100 h-100 text-start p-0 overflow-hidden"
+              style="max-width: 320px"
+              data-bs-toggle="dialog"
+              data-bs-target="#pizzaDialog"
+            >
+              <span class="ratio-4x3 w-100 d-block">
+                <img
+                  src="./img/PIZZERIA-VFC.jpg"
+                  class="card-img-top w-100 h-100 object-fit-cover"
+                  alt="Pizzería"
+                />
+              </span>
+              <span class="card-body w-100 d-block">
+                <span class="d-block fs-xl fw-semibold text-center mb-0"
+                  >Pizzería</span
+                >
+              </span>
+            </button>
+
+            <dialog
+              class="dialog"
+              id="pizzaDialog"
+              aria-labelledby="pizzaDialogLabel"
+            >
+              <div class="dialog-header">
+                <h2 class="dialog-title" id="pizzaDialogLabel">Pizzería</h2>
+                <button
+                  type="button"
+                  class="btn-close"
+                  data-bs-dismiss="dialog"
+                  aria-label="Cerrar"
+                ></button>
+              </div>
+              <div class="dialog-body">
+                <img
+                  src="./img/PIZZERIA-VFC.jpg"
+                  alt="Pizzería"
+                  class="img-fluid object-fit-contain mx-auto d-block mb-3"
+                  style="max-height: 50vh"
+                />
+                <p>Corresponde al trabajo de la Pizzeria</p>
+              </div>
+              <a
+                class="btn btn-outline theme-primary"
+                href="https://vanesa-falcioni.github.io/TDW-Clase8/"
+                target="_blank"
+                >Visitar sitio</a
+              >
+            </dialog>
+
+            <!-- tarjeta 6: game shop -->
+            <button
+              type="button"
+              class="card w-100 h-100 text-start p-0 overflow-hidden"
+              style="max-width: 320px"
+              data-bs-toggle="dialog"
+              data-bs-target="#gameshopDialog"
+            >
+              <span class="ratio-4x3 w-100 d-block">
+                <img
+                  src="./img/GAMESHOP-VFC.jpg"
+                  class="card-img-top w-100 h-100 object-fit-cover"
+                  alt="Game Shop"
+                />
+              </span>
+              <span class="card-body w-100 d-block">
+                <span class="d-block fs-xl fw-semibold text-center mb-0"
+                  >Game Shop</span
+                >
+              </span>
+            </button>
+
+            <dialog
+              class="dialog"
+              id="gameshopDialog"
+              aria-labelledby="gameshopDialogLabel"
+            >
+              <div class="dialog-header">
+                <h2 class="dialog-title" id="gameshopDialogLabel">Game Shop</h2>
+                <button
+                  type="button"
+                  class="btn-close"
+                  data-bs-dismiss="dialog"
+                  aria-label="Cerrar"
+                ></button>
+              </div>
+              <div class="dialog-body">
+                <img
+                  src="./img/GAMESHOP-VFC.jpg"
+                  alt="Game Shop"
+                  class="img-fluid object-fit-contain mb-3"
+                  style="max-height: 50vh"
+                />
+                <p>Corresponde al trabajo del gameshop</p>
+              </div>
+              <a
+                class="btn btn-outline theme-primary"
+                href="https://vanesa-falcioni.github.io/Game-Shop/"
+                target="_blank"
+                >Visitar sitio</a
+              >
+            </dialog>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5- CONTACTO -->
+      <section id="contacto" class="py-5">
+        <div class="container py-3">
+          <div class="row g-4">
+            <div class="col-12">
+              <p class="seccion-etiqueta">Contacto</p>
+              <h2 class="fw-bold mb-3">¿Trabajamos juntos?</h2>
+              <p>Completá el formulario o conectá conmigo en mis redes.</p>
+            </div>
+            <div class="col-12">
+              <form
+                class="row g-3 bg-white p-4 rounded-4 border"
+                action="#contacto"
+                method="get"
+              >
+                <div class="col-12">
+                  <label for="nombre" class="form-label">Nombre</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Tu nombre"
+                    required
+                  />
+                </div>
+                <div class="col-12">
+                  <label for="email" class="form-label"
+                    >Correo electrónico</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    name="email"
+                    placeholder="tu@correo.com"
+                    required
+                  />
+                </div>
+                <div class="col-12">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea
+                    class="form-control"
+                    id="mensaje"
+                    name="mensaje"
+                    rows="4"
+                    placeholder="Escribí tu mensaje..."
+                    required
+                  ></textarea>
+                </div>
+                <div class="col-12">
+                  <button
+                    type="submit"
+                    class="btn btn-solid theme-primary px-4"
+                  >
+                    Enviar mensaje <i class="fa-solid fa-paper-plane ms-1"></i>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="py-4 border-top bg-inverse fg-white">
+      <div
+        class="container d-flex flex-column sm:flex-row justify-content-between align-items-center gap-3"
+      >
+        <span class="small">© 2026 Vanesa Falcioni — Portfolio </span>
+        <div class="d-flex gap-3 fs-lg">
+          <!--links -->
+          <a
+            href="https://github.com/vanesa-falcioni"
+            target="_blank"
+            aria-label="GitHub"
+            class="fg-white"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+          <a
+            href="https://www.facebook.com/vanesa.falcionichangazzo"
+            target="_blank"
+            aria-label="Facebook"
+            class="fg-white"
+            ><i class="fa-brands fa-facebook"></i
+          ></a>
+          <a
+            href="https://www.instagram.com/vanesafalcionichangazzo?jplx=OXVqazN6Zmc3anJq"
+            target="_blank"
+            aria-label="Instagram"
+            class="fg-white"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

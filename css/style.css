@@ -1,0 +1,229 @@
+:root {
+  /* Tema de Bootstrap  */
+  --bs-primary-base: #0e8a7b;
+  --bs-primary-bg: #0e8a7b;
+  --bs-primary-fg: #0e8a7b;
+  --bs-primary-fg-emphasis: #084f46;
+  --bs-primary-bg-subtle: #d9efeb;
+  --bs-primary-bg-muted: #b7e2da;
+  --bs-primary-border: #7cc9bd;
+  --bs-primary-focus-ring: rgba(14, 138, 123, 0.35);
+  --bs-primary-contrast: #fff;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: #132a3a;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.5px;
+}
+
+.text-primary {
+  color: #0e8a7b !important;
+}
+
+.btn-primary {
+  background: #0e8a7b;
+  border-color: #0e8a7b;
+}
+
+.btn-primary:hover {
+  background: #0a6a5e;
+  border-color: #0a6a5e;
+}
+
+.btn-outline-dark {
+  border-color: #132a3a;
+  color: #132a3a;
+}
+
+.btn-outline-dark:hover {
+  background: #132a3a;
+  color: #fff;
+}
+
+.navbar-brand span {
+  color: #132a3a;
+}
+
+.nav-link {
+  color: #132a3a;
+  font-weight: 600;
+}
+
+.nav-link:hover {
+  color: #0e8a7b;
+}
+/* DISEÑO GENERAL PANTALLA ESCRITORIO */
+/* fondo general del Hero y onda inferior */
+.hero {
+  background-color: #f6f8f7;
+  padding-bottom: 5rem;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 70px;
+  background-color: #e6efed;
+  border-top-left-radius: 50% 45px;
+  border-top-right-radius: 50% 25px;
+  z-index: 0;
+}
+
+.hero > .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* titulo principal en dos colores */
+.hero-titulo {
+  color: #132a3a;
+}
+
+.hero-nombre {
+  color: #0e8a7b;
+}
+
+/* marco y foto circular */
+.foto-marco {
+  z-index: 1;
+}
+
+.foto-perfil {
+  width: 320px;
+  height: 320px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center top;
+  position: relative;
+  z-index: 2;
+}
+
+/* mancha suave arriba a la izquierda de la foto */
+.foto-marco::before {
+  content: "";
+  position: absolute;
+  top: -14px;
+  left: -24px;
+  width: 230px;
+  height: 250px;
+  background-color: #0e8a7b;
+  opacity: 0.22;
+  border-radius: 62% 38% 46% 54% / 60% 44% 56% 40%;
+  z-index: 1;
+}
+
+/* mancha oscura abajo a la derecha de la foto */
+.foto-marco::after {
+  content: "";
+  position: absolute;
+  bottom: -14px;
+  right: -22px;
+  width: 210px;
+  height: 210px;
+  background-color: #0a6a5e;
+  opacity: 0.85;
+  border-radius: 44% 56% 65% 35% / 42% 58% 42% 58%;
+  z-index: 1;
+}
+
+/* SECCIONES */
+.seccion-etiqueta {
+  color: #0e8a7b;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.seccion-etiqueta::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: #ff6b5e;
+  margin-top: 8px;
+}
+
+/* HABILIDADES */
+.card-habilidad {
+  background: #fff;
+  border: 1px solid #e8eceb;
+  border-radius: 16px;
+  padding: 22px 10px;
+  height: 100%;
+  transition: 0.2s;
+}
+
+.card-habilidad i {
+  font-size: 32px;
+  color: #0e8a7b;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.card-habilidad small {
+  color: #6c757d;
+}
+
+.card-habilidad:hover {
+  transform: translateY(-4px);
+  border-color: #0e8a7b;
+  box-shadow: 0 12px 24px rgba(14, 138, 123, 0.12);
+}
+
+.card-img-top {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* FOOTER */
+footer a:hover {
+  color: #ff6b5e !important;
+}
+
+/* PANTALLA CELULARES -pantallas hasta 576*/
+@media (max-width: 576px) {
+  .foto-perfil {
+    width: 240px;
+    height: 240px;
+  }
+
+  .foto-marco::before,
+  .foto-marco::after {
+    width: 170px;
+    height: 170px;
+  }
+}
+
+/* PANTALLA TABLETS -pantallas hasta 992*/
+@media (min-width: 992px) {
+  .hero .row {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+
+  .hero .row > div:first-child {
+    flex: 0 0 50%;
+    max-width: 50%;
+    text-align: left !important;
+  }
+
+  .hero .row > div:last-child {
+    flex: 0 0 50%;
+    max-width: 50%;
+    text-align: center !important;
+  }
+}
