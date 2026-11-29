@@ -193,8 +193,8 @@ footer a:hover {
   color: #ff6b5e !important;
 }
 
-/* PANTALLA CELULARES -pantallas hasta 576*/
-@media (max-width: 576px) {
+/* PANTALLA TABLETS Y CELULARES -pantallas hasta 992*/
+@media (max-width: 991.98px) {
   .foto-perfil {
     width: 240px;
     height: 240px;
@@ -211,26 +211,5 @@ footer a:hover {
   .drawer .navbar-nav {
     margin-left: 0;
     align-items: flex-start;
-  }
-}
-
-/* PANTALLA TABLETS -pantallas hasta 992*/
-@media (min-width: 991.98px) {
-  .hero .row {
-    display: flex;
-    flex-wrap: nowrap;
-    align-items: center;
-  }
-
-  .hero .row > div:first-child {
-    flex: 0 0 50%;
-    max-width: 50%;
-    text-align: left !important;
-  }
-
-  .hero .row > div:last-child {
-    flex: 0 0 50%;
-    max-width: 50%;
-    text-align: center !important;
   }
 }
